@@ -1,0 +1,45 @@
+.user-form {
+  border: 1px solid #ddd;
+  padding: 16px;
+  background: #fff;
+}
+
+.user-form__title {
+  margin: 0 0 12px;
+  font-size: 20px;
+}
+
+.user-form__field {
+  margin-bottom: 10px;
+}
+
+.user-form__label {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.user-form__input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px;
+  border: 1px solid #bbb;
+}
+
+.user-form__input--error {
+  border-color: #d33;
+}
+
+.user-form__error {
+  display: block;
+  margin-top: 4px;
+  color: #d33;
+  font-size: 12px;
+}
+
+.user-form__button {
+  padding: 8px 12px;
+  border: 1px solid #333;
+  background: #333;
+  color: #fff;
+  cursor: pointer;
+}

@@ -1,0 +1,64 @@
+.users-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.users-page__header {
+  margin-bottom: 16px;
+}
+
+.users-page__title {
+  margin: 0;
+}
+
+.users-page__subtitle {
+  margin: 6px 0 0;
+  color: #555;
+}
+
+.users-page__top {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.users-page__search-block {
+  border: 1px solid #ddd;
+  padding: 16px;
+  background: #fff;
+}
+
+.users-page__search-label {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.users-page__search-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px;
+  border: 1px solid #bbb;
+}
+
+.users-page__list {
+  display: grid;
+  gap: 10px;
+}
+
+.users-page__state {
+  border: 1px solid #ddd;
+  background: #fff;
+  padding: 12px;
+}
+
+.users-page__state--error {
+  color: #b00;
+}
+
+@media (max-width: 700px) {
+  .users-page__top {
+    grid-template-columns: 1fr;
+  }
+}
